@@ -24,7 +24,7 @@ PKG_C_SOURCES = \
 PKG_F_SOURCES = \
   cart_methods.f95 \
   tabulate_mod.f95 \
-  utilfuncs.f95 \
+  utilfuncs.f95
 
 # object files created
 OBJECTS = $(PKG_C_SOURCES:.c=.o) $(PKG_F_SOURCES:.f95=.o)
@@ -36,4 +36,5 @@ all: $(SHLIB)
 cart_methods.o: utilfuncs.o tabulate_mod.o
 
 # define a clean function, otherwise .o files in directories won't be cleaned
-clean: rm -f $(OBJECTS) && rm -rf *.mod
+clean:
+  rm -f $(OBJECTS) && rm -rf *.mod
