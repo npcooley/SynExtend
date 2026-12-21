@@ -23,7 +23,7 @@
 # files that are the children of dot in files 
 # generated from heredocs by configure
 # or otherwise built by configure
-^src/Makevars$
+# ^src/Makevars$
 ^src/config\.h
 ^R/sysdata\.rda
 
