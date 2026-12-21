@@ -37,4 +37,4 @@ cart_methods.o: utilfuncs.o tabulate_mod.o
 
 # define a clean function, otherwise .o files in directories won't be cleaned
 clean:
-  rm -f $(OBJECTS) && rm -rf *.mod
+	rm -f $(OBJECTS) && rm -rf *.mod
